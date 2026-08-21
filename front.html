@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>.✦ ݁˖ Site 15 anos .✦ ݁˖</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            padding-top: 80px;
+            background-color: #e8f4f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        /* ===== MENU FIXO ===== */
+        header {
+            background: linear-gradient(135deg, #1a5f5a, #2c8a82);
+            padding: 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo img {
+            height: 50px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .logo img:hover {
+            transform: scale(1.05);
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: all 0.3s;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* ===== SEÇÃO INÍCIO ===== */
+        .secao-inicio {
+            background: linear-gradient(180deg, #97DBDE 0%, #c5ece8 100%);
+            padding: 80px 20px 60px;
+            border-radius: 0 0 50px 50px;
+            margin-top: 0;
+        }
+
+        .conteudo-inicio {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(139, 90, 43, 0.15);
+            color: #8b5a2b;
+            padding: 8px 25px;
+            border-radius: 30px;
+            font-size: 14px;
+            letter-spacing: 3px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 52px;
+            color: #2c5f5a;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        h1 .destaque {
+            color: #8b5a2b;
+            font-style: italic;
+        }
+
+        .subtitulo {
+            font-size: 22px;
+            color: #3a7a73;
+            margin-bottom: 30px;
+        }
+
+        .decoracao {
+            font-size: 24px;
+            color: #8b5a2b;
+            letter-spacing: 10px;
+            margin-bottom: 30px;
+        }
+
+        /* ===== SEÇÕES GERAIS ===== */
+        section {
+            padding: 70px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            scroll-margin-top: 80px;
+        }
+
+        h2 {
+            color: #2c5f5a;
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .descricao {
+            font-size: 18px;
+            color: #4a7a73;
+            margin-bottom: 40px;
+        }
+
+        /* ===== TABELA DE PREÇOS ===== */
+        .tabela-precos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .pacote {
+            background: white;
+            border-radius: 25px;
+            padding: 35px 30px 30px;
+            width: 300px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s;
+            border: 2px solid transparent;
+            position: relative;
+        }
+
+        .pacote:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .pacote.destaque-pacote {
+            border-color: #d4af37;
+            background: linear-gradient(180deg, #fffef5, #ffffff);
+            transform: scale(1.02);
+        }
+
+        .pacote.destaque-pacote:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+
+        .etiqueta {
+            background: #d4af37;
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            padding: 5px 15px;
+            border-radius: 20px;
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+        }
+
+        .cabecalho-pacote h3 {
+            font-size: 24px;
+            color: #2c5f5a;
+            margin-bottom: 5px;
+        }
+
+        .preco {
+            display: block;
+            font-size: 36px;
+            font-weight: 700;
+            color: #8b5a2b;
+            margin: 10px 0 20px;
+        }
+
+        .beneficios {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0 30px;
+            text-align: left;
+        }
+
+        .beneficios li {
+            padding: 8px 0;
+            color: #3a5a55;
+            font-size: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .beneficios li:last-child {
+            border-bottom: none;
+        }
+
+        .btn-saiba-mais {
+            display: inline-block;
+            background: linear-gradient(135deg, #2c8a82, #1a5f5a);
+            color: white;
+            padding: 12px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(26, 95, 90, 0.3);
+        }
+
+        .btn-saiba-mais:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(26, 95, 90, 0.4);
+        }
+
+        /* ===== GALERIA DE FOTOS ===== */
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .foto-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s;
+            aspect-ratio: 4/3;
+        }
+
+        .foto-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .foto-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .foto-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .legenda {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: white;
+            padding: 30px 20px 15px;
+            font-size: 16px;
+            font-weight: 500;
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .foto-item:hover .legenda {
+            opacity: 1;
+        }
+
+        /* ===== TEXTO SOBRE ===== */
+        .titulo-destaque {
+            font-size: 42px;
+            color: #2c5f5a;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+        }
+
+        .texto-sobre {
+            background: rgba(255, 255, 255, 0.92);
+            padding: 45px 55px;
+            border-radius: 30px;
+            box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+            text-align: left;
+            line-height: 1.9;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .texto-sobre h3 {
+            font-size: 28px;
+            color: #2c5f5a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .texto-sobre p {
+            font-size: 20px;
+            color: #1e3a3a;
+            font-weight: 400;
+            text-align: justify;
+            margin-bottom: 25px;
+        }
+
+        .texto-sobre strong {
+            color: #d4af37;
+            font-size: 24px;
+        }
+
+        /* ===== CONTATO ===== */
+        .contato-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .contato-item {
+            background: white;
+            padding: 20px 35px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s;
+            font-size: 18px;
+        }
+
+        .contato-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .icone {
+            font-size: 28px;
+        }
+
+        /* ===== ANIMAÇÃO DA MENSAGEM (POP-UP) ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== RESPONSIVO ===== */
+        @media (max-width: 768px) {
+            body {
+                padding-top: 120px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 13px;
+                padding: 8px 15px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            .pacote {
+                width: 100%;
+                max-width: 340px;
+            }
+
+            .pacote.destaque-pacote {
+                transform: none;
+            }
+
+            .pacote.destaque-pacote:hover {
+                transform: translateY(-10px);
+            }
+
+            .galeria-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .texto-sobre {
+                padding: 25px;
+            }
+
+            .texto-sobre p {
+                font-size: 17px;
+            }
+
+            .contato-item {
+                width: 100%;
+                justify-content: center;
+            }
+
+            #mensagemContato > div {
+                padding: 25px !important;
+                margin: 10px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- FAIXA DO MENU FIXO -->
+    <header>
+        <div class="logo">
+            <img src="logo-15-anos.png" alt="Logo 15 Anos" height="50">
+        </div>
+        <nav>
+            <a href="#inicio">✦ Início</a>
+            <a href="#precos">✦ Tabelas</a>
+            <a href="#fotos">✦ Fotos</a>
+            <a href="#sobre">✦ Sobre</a>
+            <a href="#contato">✦ Contato</a>
+        </nav>
+    </header>
+
+    <!-- SEÇÃO INÍCIO -->
+    <section id="inicio" class="secao-inicio">
+        <div class="conteudo-inicio">
+            <span class="badge">✦ 15 ANOS ✦</span>
+            <h1>Uma noite <br><span class="destaque">para recordar</span></h1>
+            <p class="subtitulo">Bem-vinda à celebração dos seus 15 anos!</p>
+            <div class="decoracao">✦ ✦ ✦</div>
+            <div class="logo">
+                <img src="logo-15-anos.png" alt="Logo 15 Anos" height="50">
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO TABELAS DE PREÇO -->
+    <section id="precos">
+        <h2>✮⋆˙ Tabelas de Preço ✮⋆˙</h2>
+        <p class="descricao">Escolha o pacote perfeito para a sua festa dos sonhos</p>
+
+        <div class="tabela-precos">
+            <div class="pacote">
+                <div class="cabecalho-pacote">
+                    <h3>🌟 Básico</h3>
+                    <span class="preco">R$ 11.500</span>
+                </div>
+                <ul class="beneficios">
+                    <li>✓ Decoração simples</li>
+                    <li>✓ Bolo + Doces</li>
+                    <li>✓ Playlist digital</li>
+                    <li>✓ Espaço para 50 convidados</li>
+                </ul>
+                <a href="#" class="btn-saiba-mais" onclick="mostrarMensagemContato('Básico')">Solicitar</a>
+            </div>
+
+            <div class="pacote destaque-pacote">
+                <div class="etiqueta">✦ MAIS ESCOLHIDO ✦</div>
+                <div class="cabecalho-pacote">
+                    <h3>💎 Premium</h3>
+                    <span class="preco">R$ 15.900</span>
+                </div>
+                <ul class="beneficios">
+                    <li>✓ Decoração temática</li>
+                    <li>✓ Buffet completo</li>
+                    <li>✓ DJ + Iluminação</li>
+                    <li>✓ Espaço para 120 convidados</li>
+                    <li>✓ Camarim exclusivo</li>
+                </ul>
+                <a href="#" class="btn-saiba-mais" onclick="mostrarMensagemContato('Premium')">Solicitar</a>
+            </div>
+
+            <div class="pacote">
+                <div class="cabecalho-pacote">
+                    <h3>👑 Luxo</h3>
+                    <span class="preco">R$ 30.200</span>
+                </div>
+                <ul class="beneficios">
+                    <li>✓ Decoração premium</li>
+                    <li>✓ Buffet Gourmet</li>
+                    <li>✓ Banda ao vivo</li>
+                    <li>✓ Espaço para 200 convidados</li>
+                    <li>✓ Vídeo + Fotógrafo</li>
+                    <li>✓ Carro de luxo</li>
+                </ul>
+                <a href="#" class="btn-saiba-mais" onclick="mostrarMensagemContato('Luxo')">Solicitar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO FOTOS -->
+    <section id="fotos">
+        <h2>✮⋆˙ Galeria de Fotos ✮⋆˙</h2>
+        <p class="descricao">Inspire-se com momentos inesquecíveis</p>
+
+        <div class="galeria-grid">
+            <div class="foto-item">
+                <img src="https://produtora7.com.br/wp-content/uploads/2025/08/Festa-de-15-anos-completa-1024x683.jpg" alt="Festa 15 anos">
+                <div class="legenda">✨ Decoração Encantadora</div>
+            </div>
+            <div class="foto-item">
+                <img src="https://cdn.alboompro.com/5e5829eb68fee500019bc6fe_676de9dda2349e000115f427/large/festa_de_15_anos_da_debutante_evellyn_buffet_cedrom_av_dr_candido_motta_filho_922-_cidade_sao_francisco_sao-paulo-_sp_-05351-000_brasil-76.jpg?v=1" alt="Festa 15 anos">
+                <div class="legenda">🌸 Mesa de Doces</div>
+            </div>
+            <div class="foto-item">
+                <img src="https://bisutti.com.br/wp-content/uploads/2022/02/CI_DE_21.11.19-36-1-1-scaled-1.jpg" alt="Festa 15 anos">
+                <div class="legenda">💃 Pista de Dança</div>
+            </div>
+            <div class="foto-item">
+                <img src="https://blog.portalfestas.com.br/wp-content/uploads/2022/04/festa-de-15-anos-simples-1.jpg" alt="Festa 15 anos">
+                <div class="legenda">🎂 Bolo dos Sonhos</div>
+            </div>
+            <div class="foto-item">
+                <img src="https://blog.portalfestas.com.br/wp-content/uploads/2022/04/festa-de-15-anos-simples-1.jpg" alt="Festa 15 anos">
+                <div class="legenda">🎈 Chegada da Debutante</div>
+            </div>
+            <div class="foto-item">
+                <img src="https://www.minhafesta.com.br/blog/wp-content/uploads/2023/02/festa-de-15-anos-decoracao-luxo-1.jpg" alt="Festa 15 anos">
+                <div class="legenda">🌟 Noite Mágica</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE -->
+    <section id="sobre">
+        <h2 class="titulo-destaque">✦ Sobre Nós ✦</h2>
+        
+        <div class="texto-sobre">
+            <h3>✮⋆˙ Como funciona a nossa magia? ✮⋆˙</h3>
+            <p>
+                Sabemos que planejar uma festa pode parecer um desafio, mas aqui, a nossa missão é transformar esse processo em uma experiência leve e prazerosa. Funciona assim: ouvimos atentamente os seus desejos, cuidamos de cada detalhe técnico (sonorização, iluminação, espaço) e alinhamos tudo com a mais alta qualidade, para que no grande dia, a única preocupação de vocês seja se divertir. Da montagem à despedida, estamos ao seu lado, garantindo que tudo saia exatamente como planejado.
+            </p>
+
+            <h3>𓂃 ✮⋆˙ Nosso Compromisso com Você ✮⋆˙ 𓂃</h3>
+            <p>
+                Nosso compromisso vai além do contrato. É com a sua felicidade. Valorizamos a transparência, a pontualidade e a excelência. Aqui, cada festa é única, porque cada cliente é único. Nosso maior orgulho é saber que, ao final da noite, olhamos nos olhos de vocês e vemos a realização de um sonho. E é por isso que estamos aqui há <strong>15 anos</strong>: porque o nosso negócio é feito de gente, de emoção e de confiança.
+            </p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato">
+        <h2>✮⋆˙ Contato ✮⋆˙</h2>
+        <p class="descricao">Entre em contato e realize o sonho da sua festa!</p>
+        
+        <div class="contato-info">
+            <div class="contato-item">
+                <span class="icone">📱</span>
+                <span><strong>(42) 99986-4328</strong></span>
+            </div>
+            <div class="contato-item">
+                <span class="icone">📸</span>
+                <span><strong>@recordar15</strong></span>
+            </div>
+            <div class="contato-item">
+                <span class="icone">✉️</span>
+                <span><strong>contato@recordar15.com</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIV PARA MENSAGEM DE CONTATO (POP-UP) -->
+    <div id="mensagemContato" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 9999; justify-content: center; align-items: center; padding: 20px;">
+        <div style="background: white; max-width: 500px; margin: auto; padding: 40px; border-radius: 30px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); text-align: center; position: relative; animation: fadeInUp 0.5s;">
+            <span onclick="fecharMensagem()" style="position: absolute; top: 15px; right: 25px; font-size: 30px; cursor: pointer; color: #999; transition: all 0.3s;" onmouseover="this.style.color='#333'" onmouseout="this.style.color='#999'">&times;</span>
+            <h2 style="color: #2c5f5a; margin-bottom: 15px; font-size: 28px;">🎉 Parabéns pela escolha!</h2>
+            <p style="font-size: 18px; color: #3a5a55; margin-bottom: 25px; line-height: 1.6;">
+                Você selecionou o pacote <strong id="pacoteSelecionado" style="color: #d4af37; font-size: 22px;">Premium</strong>.<br><br>
+                Para darmos continuidade e realizarmos a festa dos seus sonhos, <strong>entre em contato conosco</strong> pelos canais abaixo:
+            </p>
+            
+            <div style="display: flex; flex-direction: column; gap: 15px; margin: 25px 0;">
+                <div style="display: flex; align-items: center; justify-content: center; gap: 12px; background: #f8f8f8; padding: 12px; border-radius: 15px; transition: all 0.3s;" onmouseover="this.style.background='#e8f4f5'" onmouseout="this.style.background='#f8f8f8'">
+                    <span style="font-size: 24px;">📱</span>
+                    <span style="font-weight: 600; color: #1a5f5a; font-size: 18px;">(42) 99986-4328</span>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 12px; background: #f8f8f8; padding: 12px; border-radius: 15px; transition: all 0.3s;" onmouseover="this.style.background='#e8f4f5'" onmouseout="this.style.background='#f8f8f8'">
+                    <span style="font-size: 24px;">📸</span>
+                    <span style="font-weight: 600; color: #1a5f5a; font-size: 18px;">@recordar15</span>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 12px; background: #f8f8f8; padding: 12px; border-radius: 15px; transition: all 0.3s;" onmouseover="this.style.background='#e8f4f5'" onmouseout="this.style.background='#f8f8f8'">
+                    <span style="font-size: 24px;">✉️</span>
+                    <span style="font-weight: 600; color: #1a5f5a; font-size: 18px;">contato@recordar15.com</span>
+                </div>
+            </div>
+            
+            <button onclick="fecharMensagem()" style="background: linear-gradient(135deg, #2c8a82, #1a5f5a); color: white; border: none; padding: 14px 50px; border-radius: 30px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 10px; transition: all 0.3s; box-shadow: 0 4px 15px rgba(26, 95, 90, 0.3);" onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 25px rgba(26, 95, 90, 0.4)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(26, 95, 90, 0.3)'">
+                ✦ Fechar ✦
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function mostrarMensagemContato(pacote) {
+            document.getElementById('pacoteSelecionado').textContent = pacote;
+            document.getElementById('mensagemContato').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function fecharMensagem() {
+            document.getElementById('mensagemContato').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        document.getElementById('mensagemContato').addEventListener('click', function(e) {
+            if (e.target === this) {
+                fecharMensagem();
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                fecharMensagem();
+            }
+        });
+    </script>
+
+</body>
+</html>
